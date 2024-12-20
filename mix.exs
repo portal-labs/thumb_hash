@@ -6,7 +6,7 @@ defmodule ThumbHash.MixProject do
       app: :thumb_hash,
       name: "ThumbHash",
       description: "An Elixir bridge to the Rust ThumbHash library.",
-      version: "0.2.0",
+      version: "0.2.1",
       elixir: "~> 1.14",
       start_permanent: Mix.env() == :prod,
       deps: deps(),
