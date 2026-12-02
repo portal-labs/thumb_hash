@@ -13,7 +13,7 @@ by adding `thumb_hash` to your list of dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:thumb_hash, "~> 0.2.0"}
+    {:thumb_hash, "~> 0.3.0"}
   ]
 end
 ```

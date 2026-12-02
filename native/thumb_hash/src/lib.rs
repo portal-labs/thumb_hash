@@ -338,4 +338,4 @@ pub fn thumb_hash_to_approximate_aspect_ratio(hash: &[u8]) -> Result<f32, ()> {
     Ok(lx as f32 / ly as f32)
 }
 
-rustler::init!("Elixir.ThumbHash", [rgba_to_thumb_hash, thumb_hash_to_rgba]);
+rustler::init!("Elixir.ThumbHash");
