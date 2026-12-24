@@ -35,7 +35,7 @@ defmodule ThumbHash.MixProject do
   # Run "mix help deps" to learn about dependencies.
   defp deps do
     [
-      {:image, ">= 0.55.2 and < 1.0.0"},
+      {:image, ">= 0.55.2 and < 2.0.0"},
       {:rustler, "~> 0.38"},
       {:ex_doc, ">= 0.0.0", only: :dev, runtime: false}
     ]
